@@ -95,8 +95,12 @@ export function LoginForm() {
 
       <Card className="w-full max-w-md shadow-2xl border-0 bg-white/80 backdrop-blur-sm">
         <CardHeader className="space-y-2 text-center pb-8">
-          <div className="mx-auto w-16 h-16 bg-gradient-to-r from-blue-600 to-emerald-600 rounded-2xl flex items-center justify-center mb-4 shadow-lg">
-            <Lock className="w-8 h-8 text-white" />
+          <div className="mx-auto mb-6">
+            <img 
+              src="https://res.cloudinary.com/dny7tqd0d/image/upload/v1755503447/business-logos/kzlzjquorjuzmklredpu.png" 
+              alt="SalesFlow Logo" 
+              className="w-32 h-16 mx-auto"
+            />
           </div>
           <CardTitle className="text-3xl font-bold bg-gradient-to-r from-gray-900 to-gray-600 bg-clip-text text-transparent">
             Welcome Back
@@ -191,7 +195,7 @@ export function LoginForm() {
             <Button
               type="submit"
               disabled={isSubmitting || isLoading}
-              className="w-full h-12 bg-gradient-to-r from-blue-600 to-emerald-600 hover:from-blue-700 hover:to-emerald-700 text-white font-semibold rounded-lg shadow-lg hover:shadow-xl transition-all duration-200 transform hover:scale-[1.02]"
+              className="w-full h-12 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg shadow-lg hover:shadow-xl transition-all duration-200 transform hover:scale-[1.02]"
             >
               {isSubmitting || isLoading ? (
                 <>
